@@ -43,14 +43,13 @@ I am a **Vibe-Coder** and Full-Stack Developer. I don't just write code; I orche
 
 ### 📊 GitHub Stats
 
-<!-- Replace 's123ergo1' with your actual GitHub username if it's different -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=s123ergo1&show_icons=true&theme=radical&hide_border=true" alt="Sergey's GitHub stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=s123ergo1&theme=radical&hide_border=true" alt="Sergey's GitHub streak" />
+  <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=s123ergo1&show_icons=true&theme=radical&hide_border=true" alt="Sergey's GitHub stats" />
+  <img src="https://streak-stats.demolab.com?user=s123ergo1&theme=radical&hide_border=true" alt="Sergey's GitHub streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=s123ergo1&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=s123ergo1&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
 </p>
 
 ---
@@ -100,12 +99,12 @@ print("Добро пожаловать в мое цифровое простра
 ### 📊 Статистика GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=s123ergo1&show_icons=true&theme=radical&hide_border=true&locale=ru" alt="Статистика GitHub Сергея" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=s123ergo1&theme=radical&hide_border=true&locale=ru" alt="Серия коммитов" />
+  <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=s123ergo1&show_icons=true&theme=radical&hide_border=true&locale=ru" alt="Статистика GitHub Сергея" />
+  <img src="https://streak-stats.demolab.com?user=s123ergo1&theme=radical&hide_border=true&locale=ru" alt="Серия коммитов" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=s123ergo1&layout=compact&theme=radical&hide_border=true&locale=ru" alt="Топ языков" />
+  <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=s123ergo1&layout=compact&theme=radical&hide_border=true&locale=ru" alt="Топ языков" />
 </p>
 
 <p align="center">
