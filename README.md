@@ -19,7 +19,6 @@ I am a **Vibe-Coder** and Full-Stack Developer. I don't just write code; I orche
 - 👯 **I’m looking to collaborate on:** Innovative AI-driven products, automating boring routines, and building cool MVPs from scratch.
 - 🤔 **I’m looking for help with:** Scaling AI agent workflows and finding interesting commercial projects.
 - 💬 **Ask me about:** Vibe-coding, Python, building AI agents, Telegram Bot API, and full-stack architecture.
-- 📫 **How to reach me:** [Telegram](https://t.me/s123ergo1) | [Email](mailto:your_s123ergo1@yandexru)
 - 😄 **Pronouns:** He/Him
 - ⚡ **Fun fact:** I can build a full-stack app in almost any language, but I'll probably use Python and AI to do it twice as fast. 🏎️💨
 
@@ -74,7 +73,6 @@ print("Добро пожаловать в мое цифровое простра
 - 👯 **Ищу проекты для коллаборации:** Инновационные продукты на базе ИИ, автоматизация рутины и создание крутых MVP с нуля.
 - 🤔 **Ищу помощь в:** Масштабировании рабочих процессов ИИ-агентов и поиске интересных коммерческих проектов.
 - 💬 **Спросите меня о:** Вайб-кодинге, Python, создании ИИ-агентов, Telegram Bot API и фулстек архитектуре.
-- 📫 **Как со мной связаться:** [Telegram](https://t.me/s123ergo1) | [Email](mailto:your_s123ergo1@yandex.ru)
 - 😄 **Обращение:** Он/Его (He/Him)
 - ⚡ **Забавный факт:** Я могу собрать фулстек приложение почти на любом языке, но скорее всего использую Python и ИИ, чтобы сделать это в два раза быстрее. 🏎️💨
 
